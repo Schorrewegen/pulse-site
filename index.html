@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse — Performance at a glance. | Mac menu bar monitor</title>
+<meta name="description" content="A free, native system monitor for Apple Silicon. See CPU, GPU, available RAM, temperature and network activity in your Mac menu bar.">
+<meta name="theme-color" content="#090b0b"><meta property="og:type" content="website">
+<meta property="og:title" content="Pulse — Performance at a glance."><meta property="og:description" content="A free, lightweight menu bar monitor for Apple Silicon."><meta property="og:image" content="Pulse.png">
+<link rel="icon" href="Pulse.png"><link rel="stylesheet" href="style.css"><script defer src="site.js"></script>
+</head><body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.2.7c.2 1.4-.5 3-1.4 4-1 1.1-2.4 1.9-3.8 1.7-.2-1.4.5-2.9 1.4-3.9C14.3 1.5 16 .7 17.2.7ZM21.5 17c-.4 1.2-.9 2.2-1.7 3.4-1 1.5-2.1 3-3.7 3-1.5 0-2-1-3.9-1s-2.5 1-4 1c-1.5 0-2.7-1.6-3.7-3.1C1.4 15.9 1 10.1 4.2 7.8c1.3-1 2.8-1.4 4.2-1.2 1.4.2 2.7 1.1 3.8 1.1 1 0 2.9-1.3 4.9-1.2 1.1 0 3 .3 4.3 2.1-3.8 2.2-3.5 6.6.1 8.4Z"/></symbol></svg>
+<header><nav><a class="brand" href="#top"><img src="Pulse.png" alt="">Pulse</a><a href="#features">Features</a><a href="#performance">Performance</a><a href="#about">About</a><a class="small" href="Pulse.dmg" download>Download</a></nav></header>
+<main>
+<section class="hero">
+<img class="icon" src="Pulse.png" alt="Pulse app icon">
+<h1>Pulse</h1><h2>Performance at a glance.</h2>
+<p>Monitor your Mac. Without slowing it down.<br>A lightweight, native macOS system monitor built for Apple Silicon.</p>
+<a class="cta" href="Pulse.dmg" download><svg aria-hidden="true"><use href="#apple"/></svg>Download for macOS</a>
+<div class="fine">Free forever · Apple Silicon · No subscriptions</div>
+<div class="version">v1.15 · 2.98 MB · macOS 14+ · Apple Silicon</div>
+</section>
+<section class="demo" aria-label="Interactive Pulse preview">
+<div class="desktop">
+<div class="bar"><svg aria-hidden="true"><use href="#apple"/></svg><strong>Finder</strong><span class="menus">File　Edit　View　Go</span>
+<button id="meter" aria-expanded="true" aria-controls="values" aria-label="Collapse statistics"><span id="values"></span><span id="arrow">›</span></button>
+<span class="system"><svg viewBox="0 0 24 24"><path d="M2 9Q12 1 22 9M6 13Q12 8 18 13M10 17Q12 15 14 17"/></svg><svg viewBox="0 0 30 18"><rect x="1" y="3" width="24" height="12" rx="3"/><rect x="4" y="6" width="14" height="6" fill="currentColor"/><path d="M28 8v2"/></svg>9:41 AM</span></div>
+<div class="hint">Click the arrow to collapse Pulse ↗</div>
+<div class="window">
+<div class="title"><i></i><b>Pulse</b><button id="panelToggle">Collapse</button></div>
+<div class="tabs"><button id="metricsTab" aria-pressed="true">Statistics</button><button id="lookTab" aria-pressed="false">Appearance</button></div>
+<div id="metrics"><div id="rows"></div><div class="help">Drag rows or use the arrows to reorder. Choose how often each value updates.</div></div>
+<div id="look" hidden></div></div>
+</div>
+<div class="caption"><strong>Interactive demo</strong> · Sample values only. Changes stay on this page.</div>
+</section>
+<section class="block" id="features"><div class="eyebrow">Features</div><h2>Your menu bar.<br><em>Your choice.</em></h2>
+<div class="grid" id="cards"></div></section>
+<section class="block split" id="performance"><div><div class="eyebrow">Performance</div><h2>Built to measure performance. <em>Not consume it.</em></h2></div>
+<div><p>Written in Swift for Apple Silicon, Pulse reads system counters directly. A single timer schedules the next reading, and disabled metrics sit out entirely.</p><p>Collapse Pulse and readings pause by default. That leaves less work for your Mac between checks, with no Electron runtime or separate background monitor.</p></div></section>
+<section class="block split"><div><div class="eyebrow">Privacy</div><h2>Your Mac. <em>Your data.</em></h2></div><div><p>Pulse collects no personal data. No tracking, ads, accounts or subscriptions. Your settings stay on your Mac, and local monitoring works offline.</p><p>Only the optional internet speed test connects to Apple’s test service. It runs when you start it and may use substantial data.</p></div></section>
+<section class="block split" id="about"><div><div class="eyebrow">About the developer</div><h2>Built by a 14-year-old. <em>Designed for everyone.</em></h2></div>
+<div><p>Pulse started with a simple idea: monitoring your Mac shouldn't slow it down.</p><p>I'm Lucas, a 14-year-old developer from Belgium with a passion for technology and Apple products. I built Pulse to make system monitoring simpler, lighter and more accessible.</p><strong>Have feedback or an idea?</strong><p>I'd love to hear from you.</p><a class="green" href="mailto:lucasschorrewegen@gmail.com">lucasschorrewegen@gmail.com</a></div></section>
+<section class="block end" id="download"><img class="icon" src="Pulse.png" alt=""><h2>Ready in seconds.</h2>
+<ol><li>Download Pulse.</li><li>Open Pulse.dmg.</li><li>Drag Pulse into Applications.</li><li>Launch Pulse.</li></ol>
+<a class="cta" href="Pulse.dmg" download><svg aria-hidden="true"><use href="#apple"/></svg>Download for macOS</a><div class="version">v1.15 · 2.98 MB · macOS 14+ · Apple Silicon</div>
+<p class="notice">Pulse isn’t notarized by Apple yet. macOS may block the first launch. Only proceed if you trust the source. Review <a href="https://support.apple.com/guide/mac-help/mh40617/mac">Apple’s guidance</a> before using Open Anyway in System Settings → Privacy &amp; Security. Keep your security settings enabled.</p></section>
+</main>
+<footer><div><a class="brand" href="#top"><img src="Pulse.png" alt="">Pulse <span>— Performance at a glance.</span></a><a href="Pulse.dmg" download>Download</a><a href="mailto:lucasschorrewegen@gmail.com">Contact</a><a href="mailto:lucasschorrewegen@gmail.com?subject=Pulse%20feedback">Feedback</a><a id="releases" hidden>GitHub Releases</a></div><div>© <span id="year"></span> Pulse <span class="made">Made with passion in Belgium 🇧🇪</span></div></footer>
+</body></html>
